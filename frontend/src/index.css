@@ -1,0 +1,50 @@
+@import "tailwindcss";
+ @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+          }
+
+          @keyframes fadeInUp {
+            from {
+              opacity: 0;
+              transform: translateY(40px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+
+          @keyframes slideDown {
+            from {
+              opacity: 0;
+              transform: translateY(-40px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+
+          .animate-fadeIn {
+            animation: fadeIn 1s ease forwards;
+          }
+
+          .animate-fadeInUp {
+            animation: fadeInUp 1s ease forwards;
+          }
+
+          .animate-slideDown {
+            animation: slideDown 1s ease forwards;
+          }
+
+          .delay-200 {
+            animation-delay: 0.2s;
+          }
+
+          .delay-500 {
+            animation-delay: 0.5s;
+          }
+          .app-bg {
+  @apply bg-gradient-to-br from-gray-500 via-gray-900 to-black text-white;
+}
