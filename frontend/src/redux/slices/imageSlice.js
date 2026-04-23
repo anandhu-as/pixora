@@ -17,6 +17,9 @@ export const generateImageThunk = createAsyncThunk(
       if (err.response && err.response.data && err.response.data.error) {
         return rejectWithValue(err.response.data.error);
       }
+      if (err.code === 'ERR_NETWORK') {
+        return rejectWithValue('Cannot reach server. Start backend on http://localhost:5000 and try again.');
+      }
       return rejectWithValue('Failed to generate image. Please try again.');
     }
   }

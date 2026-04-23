@@ -8,15 +8,17 @@ import Gallery from "./Pages/Gallery";
 
 const App = () => {
   return (
-    <div className="bg-white min-h-screen">
+    <div className="app-bg">
       <BrowserRouter>
       <NavBar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/promptinput" element={<PromptInput />} />
-        <Route path="/gallery" element={<Gallery />} />
-      </Routes>
+      <div className="pt-24 pb-12">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/promptinput" element={<PromptInput />} />
+          <Route path="/gallery" element={<Gallery />} />
+        </Routes>
+      </div>
     </BrowserRouter>
     </div>
   );
